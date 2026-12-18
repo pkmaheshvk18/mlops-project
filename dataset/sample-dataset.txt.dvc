@@ -1,0 +1,5 @@
+outs:
+- md5: 0f460ebcc161bc0cecb57765fe5c4826
+  size: 35
+  hash: md5
+  path: sample-dataset.txt
